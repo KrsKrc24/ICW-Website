@@ -13,6 +13,8 @@
     {lat:42.36,lng:-71.06,name:"Massachusetts"},
     {lat:40.71,lng:-74.01,name:"New York City, NY"},
     {lat:35.79,lng:-78.78,name:"Cary, NC"},
+    {lat:35.99,lng:-78.90,name:"Durham, NC"},
+    {lat:32.78,lng:-96.80,name:"Dallas, TX"},
     {lat:30.51,lng:-97.68,name:"Round Rock, TX"},
     {lat:47.82,lng:-122.28,name:"Lynwood, WA"},
     {lat:47.62,lng:-122.04,name:"Sammamish, WA"},
